@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    width: 300px;
+    padding: 10px;
+}
+
+#search-container {
+    margin-bottom: 15px;
+}
+
+#searchInput, #passwordInput {
+    width: 200px;
+    padding: 5px;
+    margin-bottom: 5px;
+}
+
+#searchButton {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+#results {
+    margin-top: 20px;
+}
+
+.result-item {
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}

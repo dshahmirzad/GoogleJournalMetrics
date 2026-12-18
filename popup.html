@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Journal Metrics</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            width: 300px;
+            padding: 10px;
+        }
+
+        #search {
+            width: 100%;
+            padding: 5px;
+            margin-bottom: 10px;
+        }
+
+        #search-button {
+            width: 100%;
+            padding: 10px;
+            background-color: #000000;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #result {
+            margin-top: 10px;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+    <h2>Journal metrics</h2>
+    <input type="text" id="search" placeholder="Enter Journal Name/ISSN" />
+    <button id="search-button">Search</button>
+    <div id="result"></div>
+    <!-- Include the local xlsx library -->
+    <script src="xlsx.full.min.js"></script> <!-- Local script path -->
+    <script src="popup.js"></script>
+</body>
+</html>
